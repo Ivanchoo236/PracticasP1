@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />">
+   </head>
+   
+  
+</head>
+<body>
+    <div class= "contenedor">
+        <img class="imagen" src="Academia.jpg" alt="">
+    </div>
+</body>
+<body>
+    <header>
+        <nav>
+            <a href="" class="nav-lin">INICIO</a>
+            <a href="" class="nav-lin">CLASES</a>
+            <a href="" class="nav-lin">CONTACTOS</a>     
+    </header>
+    <section id="INICIO">
+      <div>
+        <div class="presentacion">
+            <h1>Quienes Somos</h1>
+            <p>"Esta es una academia de danzas comprometida con la formación artística, el desarrollo corporal y la expresión individual de cada uno de nuestros estudiantes;Llevamos 4 años formando profesionales en la localidad de Las Toscas"</p>
+        </div>
+        
+    </div>
+    
+    <div class="carousel">
+        <div class="slides" id="slides">
+          <div class="slide"><img src="img2.jpg" alt=""></div>
+          <div class="slide"><img src="img3.jpg" alt=""></div>
+          <div class="slide"><img src="img4.jpg" alt=""></div>
+          <div class="slide"><img src="img5.jpg" alt=""></div>
+          <div class="slide"><img src="img6.jpg" alt=""></div>
+          <div class="slide"><img src="img7.jpg" alt=""></div>
+        </div>
+        <div class="buttons">
+          <button onclick="moveSlide(-1)">❮</button>
+          <button onclick="moveSlide(1)">❯</button>
+        </div>
+      </div>
+      
+      <script>
+        let currentSlide = 0;
+      
+        function moveSlide(direction) {
+          const slides = document.getElementById("slides");
+          const totalSlides = slides.children.length;
+      
+          currentSlide = (currentSlide + direction + totalSlides) % totalSlides;
+          slides.style.transform = `translateX(-${currentSlide * 100}%)`;
+        }
+      </script>
+    </section>
+    <section id="CLASES">
+       <div class="presentacion">
+            <h1>Horarios</h1>
+            
+        </div>
+        
+      <div class="hora">
+        <img src="img10.jpg" alt="">
+
+      </div>
+      <section>
+        <div class="redes">
+            <h1>Contactos</h1>
+            
+        </div>
+        <div class="social-link">
+              <a href="https://www.facebook.com/cmbaccesoriosok" ><i class="fa-brands fa-facebook"></i></a>
+                       
+              <a href="https://www.instagram.com/academiapisandofirme/" ><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      
+
+      </section>
+       
+     
+      
+      </body>
+      </html>
+    
+
+</body>
+
+
+</html>
